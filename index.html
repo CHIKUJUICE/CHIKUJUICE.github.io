@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athena: a personal AI assistant by Parth Jadav</title>
+<meta name="description" content="Athena is a JARVIS-style personal voice assistant built by Parth Jadav: live multilingual voice, calendar and job-email help, a private on-device brain, and a cinematic interface.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0816;--ink:#f4eefc;--soft:#b9acd6;--faint:#7a6f9c;--line:rgba(190,150,255,.18);--pink:#ff8ccd;--violet:#b482ff;--blue:#6ea5ff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;
+  background-image:radial-gradient(1200px 700px at 70% -10%,rgba(180,130,255,.16),transparent 60%),radial-gradient(900px 600px at -10% 30%,rgba(255,140,205,.10),transparent 60%)}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+nav b{font:600 20px Fraunces,serif;letter-spacing:.01em}
+nav a{color:var(--soft);text-decoration:none;margin-left:22px;font-size:14px}
+nav a:hover{color:var(--ink)}
+.hero{padding:70px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+h1{font:600 clamp(40px,5.4vw,64px)/1.05 Fraunces,serif;margin:0 0 18px;letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--pink),var(--violet),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{font-size:19px;color:var(--soft);max-width:560px}
+.tag{font:500 12px JetBrains Mono,monospace;letter-spacing:.18em;color:var(--violet);text-transform:uppercase;margin-bottom:14px}
+.orb{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff6fb 0 2%,rgba(255,140,205,.55) 12%,rgba(180,130,255,.35) 32%,rgba(110,165,255,.12) 55%,transparent 70%);
+  filter:blur(.3px);animation:breathe 6s ease-in-out infinite;position:relative}
+.orb::after{content:"";position:absolute;inset:14%;border-radius:50%;border:1px dashed rgba(190,150,255,.35);animation:spin 40s linear infinite}
+@keyframes breathe{50%{transform:scale(1.05);filter:blur(1px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:30px 0 10px}
+.shots figure{margin:0}
+.shots img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.shots figcaption{font-size:13px;color:var(--faint);margin-top:8px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font:600 32px Fraunces,serif;margin:0 0 8px}
+.sub{color:var(--soft);margin:0 0 28px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:rgba(190,150,255,.04)}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--soft);font-size:14.5px}
+.stack{display:flex;flex-wrap:wrap;gap:8px}
+.stack span{font:13px JetBrains Mono,monospace;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--faint);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--soft)}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.orb{max-width:300px;margin:0 auto}.grid,.shots{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.orb,.orb::after{animation:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><b>Athena</b><div><a href="#features">Features</a><a href="#how">How it's built</a><a href="privacy.html">Privacy</a></div></nav>
+
+  <header class="hero">
+    <div>
+      <div class="tag">Personal AI assistant · 2026</div>
+      <h1>Meet <em>Athena</em>, a personal assistant that actually knows you.</h1>
+      <p class="lede">A JARVIS-style voice assistant I designed and built for my own daily life. She talks live in English, Hindi, Marathi and Gujarati, manages my calendar and job search, thinks privately on my own laptop, and shows her work through a cinematic, living interface.</p>
+      <p style="color:var(--faint);font-size:14px;margin-top:22px">Built by <strong style="color:var(--ink)">Parth Jadav</strong>, Computer Science (AI) graduate, La Trobe University, Melbourne.</p>
+    </div>
+    <div class="orb" aria-hidden="true"></div>
+  </header>
+
+  <div class="shots">
+    <figure><img src="shot10.jpg" alt="Athena taking the shape of a clock while setting a reminder, with task panels showing calendar results" loading="lazy"><figcaption>She changes form for each task: here a clock while setting a reminder.</figcaption></figure>
+    <figure><img src="shot24.jpg" alt="Athena as a neural network pulling research data from across the screen" loading="lazy"><figcaption>Deep research: a neural web pulls each finding into her core.</figcaption></figure>
+    <figure><img src="shot66.jpg" alt="Athena's calm comfort mode with a soft warm breathing cloud of light" loading="lazy"><figcaption>Comfort mode: calm, warm and private when I need to talk.</figcaption></figure>
+  </div>
+
+  <section id="features">
+    <h2>What she does</h2>
+    <p class="sub">Everything is voice-first. Say "Hey Athena" and talk naturally; interrupt her any time.</p>
+    <div class="grid">
+      <div class="card"><h3>Live, multilingual voice</h3><p>Real-time conversation with natural interruptions, in four languages, on laptop speakers, headphones, or my iPhone.</p></div>
+      <div class="card"><h3>Calendar &amp; job inbox</h3><p>Reads and creates calendar events, watches for job-related emails only, and drafts replies for me to review. She never sends email herself.</p></div>
+      <div class="card"><h3>Private second brain</h3><p>A local AI (Ollama, the engine behind Stanford's OpenJarvis) searches my own documents on-device and keeps her running offline.</p></div>
+      <div class="card"><h3>Deep research</h3><p>Background research agents plan questions, search the web, and write a sourced report while I keep working.</p></div>
+      <div class="card"><h3>Sees the screen</h3><p>"What's this error?" She looks at the screen on request and explains it or walks me through a fix.</p></div>
+      <div class="card"><h3>Memory &amp; care</h3><p>Long-term memory, reminders, routines, morning briefings, mock interviews, and a private comfort mode for stressful days.</p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2>How it's built</h2>
+    <p class="sub">A Python core streams audio both ways, routes tasks to the right "brain", and drives a browser-based interface over WebSockets.</p>
+    <div class="stack">
+      <span>Python · asyncio</span><span>Gemini Live API</span><span>Function calling</span><span>Vosk wake word</span><span>Speaker verification (WeSpeaker)</span>
+      <span>WebRTC echo cancellation</span><span>Ollama · Qwen3 4B</span><span>Local vector search</span><span>Google Calendar &amp; Gmail APIs</span>
+      <span>aiohttp WebSockets</span><span>Canvas particle engine</span><span>Tailscale (phone access)</span><span>ntfy push</span>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Parth Jadav · Melbourne, Australia</span>
+    <span><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a></span>
+  </footer>
+</div>
+</body>
+</html>
